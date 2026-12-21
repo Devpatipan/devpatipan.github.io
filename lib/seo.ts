@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { contact, posts } from "./data";
 
 // Public URL of the deployed site (GitHub Pages project path). Used for sitemap and JSON-LD, which need absolute URLs.
-export const SITE_URL = "https://devpatipan.github.io/portfolio-react";
+export const SITE_URL = "https://devpatipan.github.io";
 
 export const person = {
   "@type": "Person",

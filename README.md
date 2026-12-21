@@ -1,6 +1,6 @@
 # Patipan.dev — Portfolio
 
-เว็บ portfolio ของ ปฏิภาณ เรืองยงค์ · **https://devpatipan.github.io/portfolio-react/**
+เว็บ portfolio ของ ปฏิภาณ เรืองยงค์ · **https://devpatipan.github.io/**
 
 Next.js 16 (App Router, static export) · TypeScript · Tailwind CSS 4 · Motion · MDX · Supabase (ปุ่มหัวใจ)
 

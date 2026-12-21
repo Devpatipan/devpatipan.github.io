@@ -1,7 +1,6 @@
 import Link from "next/link";
 import FadeIn from "./FadeIn";
 import Icon from "./Icon";
-import { asset } from "@/lib/asset";
 import { contact, type Project, type MiniProject } from "@/lib/data";
 
 // Every project sits in the same window chrome as the hero terminal, labelled with its path.
@@ -25,12 +24,12 @@ function Visual({ p }: { p: Project }) {
     return (
       <div className="h-full flex items-end justify-center pt-5">
         <div className="w-32 h-full rounded-t-[20px] border-4 border-b-0 border-raised overflow-hidden">
-          <img src={asset(p.cover)} alt="" loading="lazy" className="w-full h-full object-cover object-top" />
+          <img src={p.cover} alt="" loading="lazy" className="w-full h-full object-cover object-top" />
         </div>
       </div>
     );
-  if (p.cover) return <img src={asset(p.cover)} alt="" loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-500 ease-(--ease-out) group-hover:scale-[1.02]" />;
-  return <div className="h-full flex items-center justify-center">{p.logo && <img src={asset(p.logo)} alt="" className="w-20 h-20 rounded-2xl object-contain" />}</div>;
+  if (p.cover) return <img src={p.cover} alt="" loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-500 ease-(--ease-out) group-hover:scale-[1.02]" />;
+  return <div className="h-full flex items-center justify-center">{p.logo && <img src={p.logo} alt="" className="w-20 h-20 rounded-2xl object-contain" />}</div>;
 }
 
 const Tags = ({ tags }: { tags: string[] }) => (

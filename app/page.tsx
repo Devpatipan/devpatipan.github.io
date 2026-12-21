@@ -8,7 +8,6 @@ import SkillsGrep from "@/components/SkillsGrep";
 import TerminalPrompt from "@/components/TerminalPrompt";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
-import { asset } from "@/lib/asset";
 import { personSchema } from "@/lib/seo";
 import { projects, miniProjects, skills, timeline, education, stats, posts, contact } from "@/lib/data";
 
@@ -29,7 +28,7 @@ function Terminal() {
       <div className="p-5 font-mono text-sm leading-6">
         <p><span className="text-fg-3">$</span> <span className="text-fg-2">cat me.txt</span></p>
         {/* lighten blend drops the image's darker navy into the card colour, so it has no visible edge */}
-        <img src={asset("/portrait-glyph.webp")} alt="ภาพปฏิภาณวาดด้วยอักขระโค้ด" width={880} height={880} className="my-3 w-full h-auto mix-blend-lighten animate-[print_0.9s_steps(28)_0.3s_both]" />
+        <img src={"/portrait-glyph.webp"} alt="ภาพปฏิภาณวาดด้วยอักขระโค้ด" width={880} height={880} className="my-3 w-full h-auto mix-blend-lighten animate-[print_0.9s_steps(28)_0.3s_both]" />
         {/* status prints once the portrait is out, then the prompt takes typed or clicked commands */}
         <div className="animate-[print_0.3s_steps(3)_1.2s_both]">
           <p><span className="text-fg-3">$</span> <span className="text-fg-2">cat status.txt</span></p>
@@ -97,7 +96,7 @@ export default function Home() {
           <SectionTitle path="about" text="เกี่ยวกับผม" />
           <FadeIn className="grid md:grid-cols-[260px_1fr] gap-10 md:gap-16 items-start">
             <div>
-              <img src={asset("/profile.jpg")} alt="ปฏิภาณ เรืองยงค์" width={520} height={650} className="w-full max-w-[260px] aspect-[4/5] object-cover object-top rounded-2xl border border-fg/8" />
+              <img src={"/profile.jpg"} alt="ปฏิภาณ เรืองยงค์" width={520} height={650} className="w-full max-w-[260px] aspect-[4/5] object-cover object-top rounded-2xl border border-fg/8" />
               <dl className="mt-6 space-y-3 text-sm">
                 {[
                   ["ตอนนี้", `${timeline[0].title} · ${timeline[0].company}`],

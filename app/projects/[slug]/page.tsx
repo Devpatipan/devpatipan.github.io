@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Gallery from "@/components/Gallery";
-import { asset } from "@/lib/asset";
 import { projects } from "@/lib/data";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -37,7 +36,7 @@ export default async function ProjectPage({ params }: Props) {
 
         <p className="mt-8 font-mono text-sm text-fg-3">~/projects/{p.slug}</p>
         <div className="flex items-center gap-4 mt-3">
-          {p.logo && <img src={asset(p.logo)} alt="" className="w-14 h-14 rounded-xl object-contain" />}
+          {p.logo && <img src={p.logo} alt="" className="w-14 h-14 rounded-xl object-contain" />}
           <div>
             <div className="flex items-center gap-2 mb-1">
               <span className="px-1.5 py-0.5 rounded bg-raised font-mono text-xs text-fg-2">{p.badge}</span>
