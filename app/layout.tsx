@@ -12,7 +12,7 @@ const fira = Fira_Code({ subsets: ["latin"], variable: "--font-fira" });
 const description = "ปฏิภาณ เรืองยงค์ — Frontend / Mobile / Full-Stack Developer · Next.js, React, Kotlin, Rust · ผลงานจริงทั้งงานบริษัท แอปบน Google Play และ open source · เปิดรับงานฟรีแลนซ์";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://devpatipan.github.io/portfolio-react/"),
+  metadataBase: new URL("https://devpatipan.github.io/"),
   title: { default: "Patipan Rueangyong — Frontend & Mobile Developer", template: "%s | Patipan.dev" },
   description,
   openGraph: { type: "website", locale: "th_TH", siteName: "Patipan.dev", description, images: [{ url: "/og.png", width: 1200, height: 630 }] },

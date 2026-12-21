@@ -19,7 +19,7 @@ export default function TerminalPrompt() {
 
   useEffect(() => {
     console.log('%c~/patipan', 'font:600 16px monospace;color:#29ffb8');
-    console.log('%cเปิด DevTools ดูด้วย แสดงว่าเป็นสายเดียวกัน\nเว็บนี้: Next.js 16 static export + Tailwind 4, โค้ดอยู่ที่ ' + contact.github + '/portfolio-react\nพิมพ์ hire() เพื่อไปที่ช่องทางติดต่อ', 'font:13px/1.6 sans-serif;color:#a3a9b8');
+    console.log('%cเปิด DevTools ดูด้วย แสดงว่าเป็นสายเดียวกัน\nเว็บนี้: Next.js 16 static export + Tailwind 4, โค้ดอยู่ที่ ' + contact.github + '/devpatipan.github.io\nพิมพ์ hire() เพื่อไปที่ช่องทางติดต่อ', 'font:13px/1.6 sans-serif;color:#a3a9b8');
     (window as unknown as { hire: () => string }).hire = () => { go('contact'); return `ขอบคุณครับ ติดต่อได้ที่ ${contact.email}`; };
   }, []);
 

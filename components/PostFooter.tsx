@@ -2,7 +2,6 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { posts, projects, contact } from '@/lib/data';
-import { asset } from '@/lib/asset';
 
 // End of every post: the project it is about, the next read, and a way to reach me.
 // The blog layout is shared by all posts, so the current post comes from the URL.
@@ -19,7 +18,7 @@ export default function PostFooter() {
         <div>
           <p className="font-mono text-sm text-fg-3">~/projects/{project.slug}</p>
           <Link href={`/projects/${project.slug}/`} className="mt-3 flex items-center gap-4 rounded-2xl border border-fg/8 bg-card p-5 transition-colors duration-150 hover:border-fg/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint">
-            {project.logo && <img src={asset(project.logo)} alt="" className="w-12 h-12 rounded-lg object-contain shrink-0" />}
+            {project.logo && <img src={project.logo} alt="" className="w-12 h-12 rounded-lg object-contain shrink-0" />}
             <span className="min-w-0 flex-1">
               <span className="block font-medium text-fg">{project.title}</span>
               <span className="block text-sm text-fg-2 line-clamp-1">{project.subtitle}</span>
