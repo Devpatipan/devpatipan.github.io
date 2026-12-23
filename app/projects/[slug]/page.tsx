@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Gallery from "@/components/Gallery";
+import JsonLd from "@/components/JsonLd";
 import { projects } from "@/lib/data";
+import { projectImage, projectSchema } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -18,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description: p.desc,
     alternates: { canonical: `/projects/${p.slug}/` },
-    openGraph: { title, description: p.desc, ...(p.cover && { images: [p.cover] }) },
+    openGraph: { title, description: p.desc, images: [projectImage(p)] },
   };
 }
 
@@ -31,6 +33,7 @@ export default async function ProjectPage({ params }: Props) {
 
   return (
     <main className="pt-28 pb-20 px-6">
+      <JsonLd data={projectSchema(p)} />
       <article className="max-w-[860px] mx-auto">
         <Link href="/#projects" className="text-sm text-fg-2 hover:text-fg transition-colors">← ผลงานทั้งหมด</Link>
 
