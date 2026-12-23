@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Noto_Sans_Thai, Inter, Fira_Code } from "next/font/google";
+import { OG_IMAGE } from "@/lib/seo";
 import LikeButton from "@/components/LikeButton";
 import Navbar from "@/components/Navbar";
 import Providers from "@/components/Providers";
@@ -13,9 +14,9 @@ const description = "ปฏิภาณ เรืองยงค์ — Frontend
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://devpatipan.github.io/"),
-  title: { default: "Patipan Rueangyong — Frontend & Mobile Developer", template: "%s | Patipan.dev" },
+  title: { default: "Patipan Rueangyong (ปฏิภาณ เรืองยงค์) — Frontend & Mobile Developer", template: "%s | Patipan.dev" },
   description,
-  openGraph: { type: "website", locale: "th_TH", siteName: "Patipan.dev", description, images: [{ url: "/og.png", width: 1200, height: 630 }] },
+  openGraph: { type: "website", locale: "th_TH", siteName: "Patipan.dev", description, images: [OG_IMAGE] },
   twitter: { card: "summary_large_image" },
 };
 
